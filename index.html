@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Ghiaz</title>
+<meta name="claude:search" content="Personal academic website of Muhammad Ghiaz, electrical engineer. Brown menu bar, photo, contact list, about me, research and blog sections, like a portfolio or researcher homepage.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Forum&display=swap" rel="stylesheet">
+<style>
+/* layout: brown top bar; photo | contact | about; then research and blog */
+:root{--bg:#fff;--ink:#222;--brown:#4a2815;--tab:#60361c;--on:#fff;--line:#e6ddd6;color-scheme:light}
+body{background:var(--bg);color:var(--ink);font:19px/1.7 Forum,Georgia,serif}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.wrap{max-width:1180px;margin:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{background:var(--brown);color:var(--on)}
+header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 32px;padding-block:20px}
+header strong{font-weight:400;font-size:1.7rem;text-transform:uppercase}
+nav{display:flex;flex-wrap:wrap;gap:8px 28px}
+a{color:var(--tab)}
+nav a{color:var(--on);text-decoration:none}
+nav a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:3px solid #b8860b;outline-offset:2px}
+.top{display:grid;grid-template-columns:300px 1fr 1.5fr;gap:48px;padding-block:40px;align-items:start}
+.top>*{min-width:0;overflow-wrap:anywhere}
+.photo{aspect-ratio:4/5;max-width:100%;width:300px;background:var(--line);display:grid;place-items:center;font-size:5rem;color:var(--tab);overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo>*{grid-area:1/1}
+h2{display:inline-block;background:var(--tab);color:var(--on);font-weight:400;font-size:1.3rem;padding:8px 40px;margin:0 0 20px}
+h3{font-weight:400;color:var(--tab);font-size:1.6rem;line-height:1.3;margin:0}
+.contact ul{padding-left:20px;margin:0;display:grid;gap:14px}
+.contact b{color:var(--tab);font-size:1.4rem;font-weight:400}
+section.row{border-top:1px solid var(--line);padding-block:36px;scroll-margin-top:12px}
+section.row article{margin-bottom:24px;max-width:70ch}
+section.row p{margin:4px 0}
+button{font:inherit;font-size:.9rem;background:none;border:1px solid var(--tab);color:var(--tab);cursor:pointer;padding:0 12px}
+footer{background:var(--brown);color:var(--on);margin-top:24px}
+footer .wrap{padding-block:18px}
+@media (max-width:900px){.top{grid-template-columns:1fr;gap:28px}.photo{margin:auto}nav{gap:8px 24px}}
+body{margin:0}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <strong>Muhammad Ghiaz</strong>
+  <nav><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#blog">Research Blog</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main class="wrap">
+  <div class="top">
+    <div class="photo"><span>MG</span><img src="photo.jpg" alt="Muhammad Ghiaz" onerror="this.remove()"></div>
+
+    <div class="contact" id="contact">
+      <h2>Contact</h2>
+      <ul>
+        <li><h3>Assistant Executive Engineer</h3>Water &amp; Power Department, Gilgit-Baltistan, Pakistan</li>
+        <li><b>Email:</b><br>m.ghiaz@gmail.com <button type="button" id="copy">Copy</button></li>
+        <li><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/muhammad-g-2033b22a4/">Profile</a></li>
+        <li><b>GitHub:</b> <a href="https://github.com/muhammadghiaz">Portfolio</a></li>
+        <li><b>ORCID:</b> <a href="https://orcid.org/0009-0000-3298-6474">0009-0000-3298-6474</a></li>
+        <li><b>ResearchGate:</b> <a href="https://www.researchgate.net/profile/Muhammad-Ghiaz">Profile</a></li>
+      </ul>
+    </div>
+
+    <div id="about">
+      <h2>About Me</h2>
+      <p>Muhammad Ghiaz is an electrical engineer from Baltistan, Pakistan, registered with the Pakistan Engineering Council, and an MS Energy Systems scholar at USPCAS-E, NUST.</p>
+      <p>As an Assistant Executive Engineer in the Water &amp; Power Department, he monitors hydroelectric units across Kharmang, Skardu, Shigar and Ghanche. His engineering experience dates from 2015.</p>
+      <p>His research interests include hydropower performance and reliability, condition monitoring, AI for fault diagnosis and predictive maintenance, and solar-powered EV charging.</p>
+    </div>
+  </div>
+
+  <section class="row" id="experience">
+    <h2>Experience</h2>
+    <article><h3>Assistant Executive Engineer (BPS-17), 2021 – present</h3><p>Water &amp; Power Department, Gilgit-Baltistan. Monitoring availability, outages and maintenance needs of hydroelectric units; development projects under PEPRA Rules; fault response, distribution, metering and load management.</p></article>
+    <article><h3>Earlier roles, 2015 – 2020</h3><p>Site Engineer, Chandan &amp; Company, Islamabad (2020)<br>Assistant Engineer, Project Management, Musa Khan &amp; Sons, Skardu (2019)<br>Site Engineer, Haji GH &amp; Sons, Islamabad (2019)<br>Internee, IESCO, Islamabad (2017 – 2018)<br>Assistant Engineer, Quality Checking, Musa Khan &amp; Sons, Skardu (2015 – 2017)</p></article>
+  </section>
+
+  <section class="row" id="education">
+    <h2>Education</h2>
+    <article><h3>MS Energy Systems, 2026 – present</h3><p>USPCAS-E, National University of Sciences and Technology (NUST), Islamabad</p></article>
+    <article><h3>BSc Electrical Engineering, 2010 – 2014</h3><p>Government College University, Lahore. Final year project: three-phase soft starter for induction motors.</p></article>
+  </section>
+
+  <section class="row" id="projects">
+    <h2>Projects</h2>
+    <article><h3>Baltistan W&amp;P monitoring dashboard</h3><p>Unit status, available capacity and outages for 45 plants, with Python processing, data checks and KPI charts.</p></article>
+    <article><h3>Skardu Wheel and Skardu OLX</h3><p>Two marketplace mobile apps. <a href="https://github.com/muhammadghiaz/skardu-wheel">Skardu Wheel</a> · <a href="https://baltistan-technologies.vercel.app/">Baltistan Technologies</a></p></article>
+  </section>
+
+  <section class="row" id="skills">
+    <h2>Skills and Certifications</h2>
+    <article><h3>Skills</h3><p>Condition and performance monitoring, reliability metrics, PLC / HMI / SCADA data acquisition</p><p>Python, C, C++, MATLAB / Simulink, Keil, Proteus, AutoCAD, advanced Excel</p><p>Primavera, Agile, PEPRA Rules</p></article>
+    <article><h3>Certifications</h3><p>Project Management Series including Agile, Coursera (2024)<br>PLC, HMI &amp; SCADA Training, DESCON (2021)<br>Creativity &amp; Innovation Management in Engineers, PEC (2019)</p></article>
+  </section>
+
+  <section class="row" id="publications">
+    <h2>Publications</h2>
+    <p>Research in progress:</p>
+    <article><h3>Performance evaluation of small hydropower plants</h3><p>MS thesis topic: a case study of run-of-river stations in Gilgit-Baltistan, using capacity factor, availability factor, plant load factor and forced outage rate.</p></article>
+    <article><h3>Solar PV electric vehicle charging station at NUST</h3><p>Feasibility study and design of a grid-connected system with backup storage over the SEECS parking lot.</p></article>
+  </section>
+
+  <section class="row" id="blog">
+    <h2>Research Blog</h2>
+    <p>Notes on hydropower and energy systems will be posted here.</p>
+  </section>
+</main>
+
+<footer><div class="wrap">Muhammad Ghiaz · Baltistan, Pakistan</div></footer>
+
+<script>
+document.getElementById('copy').addEventListener('click',function(){
+  var b=this;
+  navigator.clipboard.writeText('m.ghiaz@gmail.com').then(function(){b.textContent='Copied'}).catch(function(){b.textContent='Select the address to copy'});
+});
+</script>
+</body>
+</html>
